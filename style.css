@@ -1,0 +1,70 @@
+:root {
+    --white: hsl(0, 0%, 100%);
+    --slate-300: hsl(212, 45%, 89%);
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--slate-300);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 20%;
+    background-color: var(--white);
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.QR{
+    display: flex;
+    justify-content: center;
+}
+.QRcode {
+    width: 100%;
+    border-radius: 0.7rem;
+
+}
+
+.info{ 
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.info .title{ 
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--slate-900);
+    line-height: 1.5rem;
+
+}
+
+.info p{ 
+color: var(--slate-500);
+line-height: 1.5rem;
+}
+
+@media (max-width:376px) {
+    .container {
+    width: 80%;
+    padding: 1.1rem;
+}
+.info{ 
+    text-align: center;
+    padding: 0.4rem 1rem 0.5rem;
+}
+.info .title{ 
+    font-size: 22px;
+    line-height: 1.7rem;
+
+}
+.info p{ 
+color: var(--slate-500);
+line-height: 1.2rem;
+}
+
+}
